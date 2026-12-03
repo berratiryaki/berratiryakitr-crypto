@@ -46,23 +46,3 @@ Tasarım, arayüz ve web geliştirme çalışmalarım.
 </details>
 
 <br clear="left" />
-
-## İlerlemem 📈
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=berratiryakitr-crypto&theme=spring&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F267151953%3Fu%3D29ce2d635cc9845302c2bfd2a22397f492c14830%26v%3D4" alt="Berra'nın GitHub istatistikleri" />
-</p>
-
-## Katkı takvimim 🗓️
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=berratiryakitr-crypto&theme=spring" alt="Berra'nın katkı etkinliği" />
-</p>
-
-## Merhaba de 👋🏻
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=berratiryakitr-crypto&theme=spring&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F267151953%3Fu%3D29ce2d635cc9845302c2bfd2a22397f492c14830%26v%3D4" alt="Berra'nın sosyal bağlantıları" />
-</p>
-
-<p align="center"><sub>Berra Tiryaki · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=berratiryakitr-crypto">GitSkins</a></sub></p>
