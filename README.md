@@ -25,7 +25,7 @@
 
 ## Üzerinde çalıştığım projeler 🚀
 
-<img align="left" width="140" src="./mini-figur.png" alt="Laptopuyla çalışan Berra'nın mini figürü" />
+<img align="left" width="160" src="./mini-figur-kedi.png" alt="Laptopta kod yazan sevimli kedi figürü" />
 
 <details>
 <summary><b>🛍️ Siftah</b></summary>
